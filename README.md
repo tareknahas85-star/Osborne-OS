@@ -15,6 +15,7 @@
 # Osborne OS
 
 **كمبيوترك كلو بكرت SD بجيبتك.**
+
 *Your whole computer on an SD card, in your pocket.*
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-D84A32.svg)](LICENSE)
@@ -64,6 +65,7 @@ The complete system, ready to write to an SD card or USB stick (32 GB or more). 
 📘 **ابدأ من هون:** الدليل التفاعلي ملف واحد بيشتغل بلا نت على أي جهاز. نزّلو وافتحو بأي متصفح.
 
 The build files and `SHA256SUMS.txt` are on the [releases page](https://github.com/tareknahas85-star/Osborne-OS/releases/tag/v1.0.0).
+
 ملفات البناء وملف `SHA256SUMS.txt` بـ[صفحة الإصدارات](https://github.com/tareknahas85-star/Osborne-OS/releases/tag/v1.0.0).
 
 ---
