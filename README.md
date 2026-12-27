@@ -37,6 +37,32 @@
 
 ## Download · التحميل
 
+### 💿 Ready-made image · الصورة الجاهزة (v2.9.0)
+
+The complete system, ready to write to an SD card or USB stick (32 GB or more). The installer runs on Windows.
+
+[⬇️ Install-Osborne.cmd](https://github.com/tareknahas85-star/Osborne-OS/releases/download/v2.9.0-image/Install-Osborne.cmd) &nbsp;·&nbsp; [⬇️ Install-Osborne.ps1](https://github.com/tareknahas85-star/Osborne-OS/releases/download/v2.9.0-image/Install-Osborne.ps1) &nbsp;·&nbsp; [📄 Release page · صفحة الإصدار](https://github.com/tareknahas85-star/Osborne-OS/releases/tag/v2.9.0-image)
+
+1. Download both files into the same folder. The installer downloads the rest (about 3.6 GB).
+2. Insert the card, double-click `Install-Osborne.cmd` and accept the administrator prompt.
+3. Choose the card, tick the confirmation box and install. ⚠️ **Everything on the card will be erased.**
+4. Boot from the card (F12, F9 or Esc, depending on the computer).
+5. On first start, choose a password for your encrypted files, then sign in with user `tarek` and password `osborne`. The system makes you choose a new password right away.
+
+<div dir="rtl">
+
+النظام الكامل، جاهز ينكتب على كرت SD أو فلاشة (32 غيغا أو أكتر). برنامج التنصيب بيشتغل على ويندوز.
+
+1. نزّل الملفين اللي فوق بنفس المجلد. برنامج التنصيب بينزّل الباقي لحالو (حوالي 3.6 غيغا).
+2. حط الكرت بالقارئ، ودبل كليك على `Install-Osborne.cmd`، ووافق على صلاحيات الأدمن.
+3. اختار الكرت، وعلّم صندوق التأكيد، وكمّل. ⚠️ **كل شي على الكرت رح ينمسح.**
+4. أقلع من الكرت (F12 أو F9 أو Esc حسب جهازك).
+5. بأول تشغيل، اختار كلمة سر لملفاتك المشفّرة، وبعدها ادخل باسم `tarek` وكلمة السر `osborne`. النظام بيخليك تختار كلمة سر جديدة فوراً.
+
+</div>
+
+### 🛠️ Build it yourself · ابنيه بإيدك
+
 | 📘 Guide · الدليل | Setup script · سكربت الإعداد | Autoinstall · التنصيب الآلي | Full guide · الدليل الكامل |
 |---|---|---|---|
 | [⬇️ Interactive guide · الدليل التفاعلي](https://github.com/tareknahas85-star/Osborne-OS/releases/download/v1.0.0/Osborne-OS-Guide.html) | [⬇️ 02-post-install-setup.sh](https://github.com/tareknahas85-star/Osborne-OS/releases/download/v1.0.0/02-post-install-setup.sh) | [⬇️ autoinstall-user-data.yaml](https://github.com/tareknahas85-star/Osborne-OS/releases/download/v1.0.0/autoinstall-user-data.yaml) | [📄 01-Build-Guide.md](./01-Build-Guide.md) |
@@ -44,8 +70,8 @@
 📘 **Start here:** the interactive guide is one HTML file that works offline on any device. Download it and open it in any browser.
 📘 **ابدأ من هون:** الدليل التفاعلي ملف واحد بيشتغل بلا نت على أي جهاز. نزّلو وافتحو بأي متصفح.
 
-All files and `SHA256SUMS.txt` are on the [releases page](https://github.com/tareknahas85-star/Osborne-OS/releases/tag/v1.0.0).
-كل الملفات وملف `SHA256SUMS.txt` بـ[صفحة الإصدارات](https://github.com/tareknahas85-star/Osborne-OS/releases/tag/v1.0.0).
+The build files and `SHA256SUMS.txt` are on the [releases page](https://github.com/tareknahas85-star/Osborne-OS/releases/tag/v1.0.0).
+ملفات البناء وملف `SHA256SUMS.txt` بـ[صفحة الإصدارات](https://github.com/tareknahas85-star/Osborne-OS/releases/tag/v1.0.0).
 
 ## Videos · الفيديوهات
 
