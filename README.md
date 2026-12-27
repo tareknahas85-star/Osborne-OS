@@ -10,32 +10,25 @@
 </p>
 <!-- TANA-LAB-BRAND-V2-END -->
 
-<h1 align="center">Osborne OS</h1>
+<div align="center">
 
-<p align="center">
-  <b>Your whole computer on an SD card, in your pocket</b><br>
-  <b>كمبيوترك كلو بكرت SD بجيبتك</b>
-</p>
+# Osborne OS
 
-<div dir="rtl">
+**كمبيوترك كلو بكرت SD بجيبتك.**
+*Your whole computer on an SD card, in your pocket.*
 
-> **ليش اسمو Osborne؟** سنة 1981 طلع **Osborne 1**، أول كمبيوتر محمول نجح بالسوق. وزنو كان حوالي 11 كيلو، شاشتو صغيرة 5 إنش، وكانو يحملوه متل الشنطة. بس فكرتو كانت كبيرة: كمبيوترك معك وين ما رحت.
->
-> **وشو علاقتنا فيه؟** نفس الحلم، بس صار أخف بكتير. **Osborne OS** هو أوبونتو حقيقي متنصّب عكرت SD حجمو 128 جيجا: بتحطو بأي كمبيوتر تقريباً، بيقلع بنظامك إنت ببرامجك وملفاتك، وملفاتك بقسم مقفول بكلمة سر. يعني كمبيوترك كلو صار وزنو غرامين وبيفوت بجيبتك.
+[![License: MIT](https://img.shields.io/badge/license-MIT-D84A32.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/tareknahas85-star/Osborne-OS?color=D84A32)](https://github.com/tareknahas85-star/Osborne-OS/releases/latest)
+
+[بالعربي](#arabic) &nbsp;·&nbsp; [English](#english) &nbsp;·&nbsp; [📘 الدليل التفاعلي · Interactive guide](https://github.com/tareknahas85-star/Osborne-OS/releases/download/v1.0.0/Osborne-OS-Guide.html)
+
+![Osborne OS: your whole computer on an SD card · كمبيوترك كلو بكرت SD بجيبتك](docs/Osborne-OS-poster.png)
 
 </div>
 
-> **Why "Osborne"?** In 1981 the **Osborne 1** became the first portable computer to sell well. It weighed about 11 kg, had a 5-inch screen, and you carried it like a suitcase, but the idea was big: your computer goes wherever you go. **Osborne OS** keeps that idea and makes it fit in your pocket: a real Ubuntu install on a 128GB SD card that boots on almost any PC, with your files in an encrypted part of the card.
+---
 
-<p align="center">
-  <img src="docs/Osborne-OS-poster.png" alt="Osborne OS: your whole computer on an SD card · كمبيوترك كلو بكرت SD بجيبتك" width="100%">
-</p>
-
-<p align="center">
-  <a href="#english">English</a> &nbsp;·&nbsp; <a href="#arabic">بالعربي</a> &nbsp;·&nbsp; 📘 <a href="https://github.com/tareknahas85-star/Osborne-OS/releases/download/v1.0.0/Osborne-OS-Guide.html">Interactive guide · الدليل التفاعلي</a>
-</p>
-
-## Download · التحميل
+## ⚡ التحميل · Download
 
 ### 💿 Ready-made image · الصورة الجاهزة (v2.9.0)
 
@@ -73,19 +66,35 @@ The complete system, ready to write to an SD card or USB stick (32 GB or more). 
 The build files and `SHA256SUMS.txt` are on the [releases page](https://github.com/tareknahas85-star/Osborne-OS/releases/tag/v1.0.0).
 ملفات البناء وملف `SHA256SUMS.txt` بـ[صفحة الإصدارات](https://github.com/tareknahas85-star/Osborne-OS/releases/tag/v1.0.0).
 
-## Videos · الفيديوهات
+---
 
-🎬 Watch the whole thing on YouTube (made with AI help, Shami voice) · شوف كل شي عاليوتيوب (معمول بمساعدة الذكاء الاصطناعي، وصوت شامي):
+<a id="arabic"></a>
 
-- ▶️ [Full walkthrough · الشرح الكامل](https://www.youtube.com/playlist?list=PLKVCo2bD6tZ0)
-- 📺 [Step by step · خطوة بخطوة](https://www.youtube.com/playlist?list=PLXL-Sy6MwrZQ)
+## 🇸🇾 بالعربي
+
+دليل وسكربتات بتحوّل كرت SD حجمو 128 جيجا لكمبيوتر بتحملو بجيبتك.
+
+هو نظام أوبونتو حقيقي عالكرت، مو نسخة تجريبية مؤقتة. بتحط الكرت بأي كمبيوتر تقريبًا فبيقلع بنظامك أنت، بملفاتك وبرامجك. سطح المكتب خفيف وسريع، وملفاتك محفوظة بقسم مقفول من الكرت ما حدا بيقدر يفتحو بدون كلمة السر.
+
+### الملفات الموجودة هون
+
+- [`01-Build-Guide.md`](./01-Build-Guide.md) هو الدليل الكامل، خطوة خطوة
+- [`02-post-install-setup.sh`](./02-post-install-setup.sh) سكربت بتشغّلو بعد التنصيب. بيجهّزلك سطح المكتب والشبكة وباقي الأمور
+- [`autoinstall-user-data.yaml`](./autoinstall-user-data.yaml) ملف جاهز بينصّبلك النظام. **جواتو قيم فاضية** (`CHANGE_ME_HASH_NOT_PLAINTEXT` و `CHANGE_ME_TEMPORARY_PASSPHRASE`). حط قيمك الخاصة قبل ما تستخدمو
+
+### شغلات منيح تعرفها
+
+- الكرت مقسوم لـ 4 أقسام، منشان النظام يقلع عالأجهزة القديمة والجديدة سوا
+- ملفاتك بقسم مقفول خاص فيها، بعيد عن قسم النظام. وإذا نصّبت النظام من جديد بعدين، ملفاتك بتضل سليمة
+- انضافت كم إعدادات منشان الكرت يعيش أطول، لأن كروت SD بتتعب من كتر الكتابة عليها
+
+⚠️ **قبل ما تشغّل هاد عكمبيوتر حقيقي:** جرّبو أول شي عجهاز تجريبي أو قرص فاضي. لأنك إذا اخترت القرص الغلط بالغلط، ممكن تمسح كل شي عليه.
 
 ---
 
-
 <a id="english"></a>
 
-## In English
+## 🇬🇧 In English
 
 A guide and scripts to turn a 128GB SD card into a computer you carry in your pocket.
 
@@ -107,31 +116,29 @@ It is a real Ubuntu system on the card, not a live or test copy. You put the car
 
 ---
 
-<a id="arabic"></a>
+## 🎬 الفيديوهات · Videos
 
-## بالعربي
+🎬 Watch the whole thing on YouTube (made with AI help, Shami voice) · شوف كل شي عاليوتيوب (معمول بمساعدة الذكاء الاصطناعي، وصوت شامي):
 
-دليل وسكربتات بتحوّل كرت SD حجمو 128 جيجا لكمبيوتر بتحملو بجيبتك.
+- ▶️ [Full walkthrough · الشرح الكامل](https://www.youtube.com/playlist?list=PLKVCo2bD6tZ0)
+- 📺 [Step by step · خطوة بخطوة](https://www.youtube.com/playlist?list=PLXL-Sy6MwrZQ)
 
-هو نظام أوبونتو حقيقي عالكرت، مو نسخة تجريبية مؤقتة. بتحط الكرت بأي كمبيوتر تقريبًا فبيقلع بنظامك أنت، بملفاتك وبرامجك. سطح المكتب خفيف وسريع، وملفاتك محفوظة بقسم مقفول من الكرت ما حدا بيقدر يفتحو بدون كلمة السر.
-
-### الملفات الموجودة هون
-
-- [`01-Build-Guide.md`](./01-Build-Guide.md) هو الدليل الكامل، خطوة خطوة
-- [`02-post-install-setup.sh`](./02-post-install-setup.sh) سكربت بتشغّلو بعد التنصيب. بيجهّزلك سطح المكتب والشبكة وباقي الأمور
-- [`autoinstall-user-data.yaml`](./autoinstall-user-data.yaml) ملف جاهز بينصّبلك النظام. **جواتو قيم فاضية** (`CHANGE_ME_HASH_NOT_PLAINTEXT` و `CHANGE_ME_TEMPORARY_PASSPHRASE`). حط قيمك الخاصة قبل ما تستخدمو
-
-### شغلات منيح تعرفها
-
-- الكرت مقسوم لـ 4 أقسام، منشان النظام يقلع عالأجهزة القديمة والجديدة سوا
-- ملفاتك بقسم مقفول خاص فيها، بعيد عن قسم النظام. وإذا نصّبت النظام من جديد بعدين، ملفاتك بتضل سليمة
-- انضافت كم إعدادات منشان الكرت يعيش أطول، لأن كروت SD بتتعب من كتر الكتابة عليها
-
-⚠️ **قبل ما تشغّل هاد عكمبيوتر حقيقي:** جرّبو أول شي عجهاز تجريبي أو قرص فاضي. لأنك إذا اخترت القرص الغلط بالغلط، ممكن تمسح كل شي عليه.
-
+---
 
 ## Contribute · ساهم معنا
 
 Want to help? Read [CONTRIBUTING.md](CONTRIBUTING.md). Issues labelled [`good first issue`](../../labels/good%20first%20issue) are an easy start, and questions or ideas are welcome in [Discussions](../../discussions).
 
 بدك تساعد؟ اقرا [CONTRIBUTING.md](CONTRIBUTING.md). المهام اللي عليها [`good first issue`](../../labels/good%20first%20issue) بداية سهلة، وأي سؤال أو فكرة احكيها بـ [Discussions](../../discussions).
+
+## ليش اسمو Osborne؟ · Why "Osborne"?
+
+> **ليش اسمو Osborne؟** سنة 1981 طلع **Osborne 1**، أول كمبيوتر محمول نجح بالسوق. وزنو كان حوالي 11 كيلو، شاشتو صغيرة 5 إنش، وكانو يحملوه متل الشنطة. بس فكرتو كانت كبيرة: كمبيوترك معك وين ما رحت.
+>
+> **وشو علاقتنا فيه؟** نفس الحلم، بس صار أخف بكتير. **Osborne OS** هو أوبونتو حقيقي متنصّب عكرت SD حجمو 128 جيجا: بتحطو بأي كمبيوتر تقريباً، بيقلع بنظامك إنت ببرامجك وملفاتك، وملفاتك بقسم مقفول بكلمة سر. يعني كمبيوترك كلو صار وزنو غرامين وبيفوت بجيبتك.
+
+> **Why "Osborne"?** In 1981 the **Osborne 1** became the first portable computer to sell well. It weighed about 11 kg, had a 5-inch screen, and you carried it like a suitcase, but the idea was big: your computer goes wherever you go. **Osborne OS** keeps that idea and makes it fit in your pocket: a real Ubuntu install on a 128GB SD card that boots on almost any PC, with your files in an encrypted part of the card.
+
+## License · الرخصة
+
+MIT © 2026 Tarek Nahas — see [LICENSE](LICENSE).
