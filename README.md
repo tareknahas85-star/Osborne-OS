@@ -23,7 +23,15 @@
 
 [بالعربي](#arabic) &nbsp;·&nbsp; [English](#english) &nbsp;·&nbsp; [📘 الدليل التفاعلي · Interactive guide](https://github.com/tareknahas85-star/Osborne-OS/releases/download/v1.0.0/Osborne-OS-Guide.html)
 
-![Osborne OS: your whole computer on an SD card · كمبيوترك كلو بكرت SD بجيبتك](docs/Osborne-OS-poster.png)
+| سطح المكتب والملفات<br>Desktop and files | قائمة التطبيقات<br>App menu |
+|:---:|:---:|
+| ![Osborne OS: desktop and files](docs/screenshots/desktop.png) | ![Osborne OS: app menu](docs/screenshots/apps.png) |
+| **أول تشغيل**<br>**First start** | **مراقب النظام**<br>**System monitor** |
+| ![Osborne OS: first start](docs/screenshots/welcome.png) | ![Osborne OS: system monitor](docs/screenshots/monitor.png) |
+
+<sub>لقطات حقيقية من الصورة الجاهزة v2.9.0 وهي شغالة على جهاز وهمي.</sub>
+
+<sub>Real screenshots of the ready-made v2.9.0 image running in a virtual machine.</sub>
 
 </div>
 
