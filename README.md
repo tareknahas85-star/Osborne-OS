@@ -43,7 +43,7 @@
 
 The complete system, ready to write to an SD card or USB stick (32 GB or more). The installer runs on Windows.
 
-> ⚠️ **Known problem (v2.9.0):** for now, use a card of 128 GB or more. Smaller cards (32 or 64 GB) are written but do not start, and a few 128 GB cards that are slightly smaller than usual can have the same problem. A fix is being tested.
+> ℹ️ **Installer updated (29 Dec 2026):** it now fits the system to the size of the card, so 32 and 64 GB cards can start too. If you downloaded `Install-Osborne.ps1` before that, download it again. Tested on virtual 32, 64 and 128 GB cards, not yet on real small cards.
 
 [⬇️ Install-Osborne.cmd](https://github.com/tareknahas85-star/Osborne-OS/releases/download/v2.9.0-image/Install-Osborne.cmd) &nbsp;·&nbsp; [⬇️ Install-Osborne.ps1](https://github.com/tareknahas85-star/Osborne-OS/releases/download/v2.9.0-image/Install-Osborne.ps1) &nbsp;·&nbsp; [📄 Release page · صفحة الإصدار](https://github.com/tareknahas85-star/Osborne-OS/releases/tag/v2.9.0-image)
 
@@ -57,7 +57,7 @@ The complete system, ready to write to an SD card or USB stick (32 GB or more). 
 
 النظام الكامل، جاهز ينكتب على كرت SD أو فلاشة (32 غيغا أو أكتر). برنامج التنصيب بيشتغل على ويندوز.
 
-> ⚠️ **مشكلة معروفة (v2.9.0):** حالياً استعمل كرت 128 غيغا أو أكبر. الكروت الأصغر (32 أو 64 غيغا) بتنكتب بس ما بتقلّع، وفي كروت 128 غيغا أصغر بشوي من المعتاد ممكن يصير معها نفس الشي. التصليح قيد التجربة.
+> ℹ️ **تحديث المثبّت (29 كانون الأول 2026):** صار يظبّط النظام على حجم الكرت، فكروت 32 و64 غيغا صارت تقلّع كمان. إذا نزّلت `Install-Osborne.ps1` قبل هالتاريخ، نزّله من جديد. تجرّب على كروت وهمية 32 و64 و128 غيغا، ولسا ما تجرّب على كروت صغيرة حقيقية.
 
 1. نزّل الملفين اللي فوق بنفس المجلد. برنامج التنصيب بينزّل الباقي لحالو (حوالي 3.6 غيغا).
 2. حط الكرت بالقارئ، ودبل كليك على `Install-Osborne.cmd`، ووافق على صلاحيات الأدمن.
