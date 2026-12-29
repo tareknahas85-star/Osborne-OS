@@ -112,13 +112,13 @@ SYRIAN = {
 UMBER = {
  'dark': dict(win='#260f14', sidebar='#4a151e', border='#6b1f2a', text='#edebe0', muted='#b9a779', primary='#b9a779', card='#2e1319', row='#3a1820',
               track='#4a151e', seg='#1a0a0e', storebg='#2a1118', bar='#edebe0', iconmuted='#b9a779', panel='rgba(38,15,20,0.96)', panelb='rgba(255,255,255,0.08)',
-              tray='rgba(74,21,30,0.78)', trayb='rgba(255,255,255,0.10)', emblem_front='#b9a779', emblem_back='#6b1f2a'),
+              tray='rgba(74,21,30,0.78)', trayb='rgba(255,255,255,0.10)', emblem_front='#b9a779', emblem_back='#edebe0'),
 }
 # Charcoal (from syrian.zone/syid palette: #161616 / #3d3a3b / #ffffff). Dark-only identity.
 CHARCOAL = {
  'dark': dict(win='#161616', sidebar='#1f1d1e', border='#3d3a3b', text='#edebe0', muted='#a8a6a0', primary='#ffffff', card='#1f1d1e', row='#262425',
               track='#3d3a3b', seg='#0f0f0f', storebg='#1a1a1a', bar='#edebe0', iconmuted='#a8a6a0', panel='rgba(22,22,22,0.96)', panelb='rgba(255,255,255,0.08)',
-              tray='rgba(31,29,30,0.78)', trayb='rgba(255,255,255,0.10)', emblem_front='#ffffff', emblem_back='#3d3a3b'),
+              tray='rgba(31,29,30,0.78)', trayb='rgba(255,255,255,0.10)', emblem_front='#ffffff', emblem_back='#a8a6a0'),
 }
 IDENTITIES = {'syrian': SYRIAN, 'umber': UMBER, 'charcoal': CHARCOAL}
 DARK_ONLY_IDENTITIES = ('umber', 'charcoal')
@@ -248,7 +248,7 @@ ICONS = {
  'calculator': '<rect x="5" y="3.2" width="14" height="17.6" rx="2.6"/><path d="M8.2 7.6h7.6M8.6 12h.01M12 12h.01M15.4 12h.01M8.6 15.6h.01M12 15.6h.01M15.4 15.6h.01"/>',
  'play': '<path d="M8.4 5.6v12.8L18.6 12z" fill="currentColor" stroke="none"/>',
  'pause': '<rect x="8" y="5.5" width="2.4" height="13" rx="1.2" fill="currentColor"/><rect x="13.6" y="5.5" width="2.4" height="13" rx="1.2" fill="currentColor"/>',
- 'logo': '<path d="M4.2 5.2c0-1 .8-1.9 1.8-2.1l2.4-.5c.9-.2 1.7.5 1.7 1.4v15.6c0 .9-.8 1.7-1.7 1.9l-2.4.5c-1 .2-1.8-.5-1.8-1.5z M13.6 8.7c0-.9.8-1.7 1.7-1.9l2.4-.5c1-.2 1.8.5 1.8 1.4v11.9c0 .9-.7 1.7-1.7 1.9l-2.4.5c-1 .2-1.8-.5-1.8-1.4z" fill="currentColor" stroke="none"/>',
+ 'logo': '<path d="M6 2h8.5l5 5v13.5A1.5 1.5 0 0 1 18 22H6a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 6 2z"/><path d="M8 5.5v3M11 5.5v3M14 5.5v3"/><circle cx="12" cy="15.5" r="3" fill="currentColor" stroke="none"/>',
  'bell': '<path d="M6.5 16.5V11a5.5 5.5 0 0 1 11 0v5.5l1.5 2H5z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>',
  'power': '<path d="M12 3.5v8"/><path d="M6.6 6.8a7.8 7.8 0 1 0 10.8 0"/>',
  'restart': '<path d="M19.5 12a7.5 7.5 0 1 1-2.4-5.5"/><path d="M19.8 4.2v4.4h-4.4"/>',
@@ -340,17 +340,17 @@ class Icon(Gtk.DrawingArea):
     def set_name_(self, name): self.name = name; self.queue_draw()
 
 def draw_emblem(cr, x, y, size, col, back=None):
-    """Osborne emblem: two overlapping rounded panels (the chosen logo mark).
-    back = optional colour for the back panel (used by the Syrian identity themes); otherwise it is the front colour at half strength."""
-    cr.save(); cr.translate(x, y); rgb = hex2rgb(col) if isinstance(col, str) else col
-    k = size * 0.9 / 440.0; ox = size * 0.05; oy = (size - 340 * k) / 2.0
-    if back:
-        b = hex2rgb(back); cr.set_source_rgba(b[0], b[1], b[2], 1.0)
-    else:
-        cr.set_source_rgba(rgb[0], rgb[1], rgb[2], rgb[3] * 0.5 if len(rgb) > 3 else 0.5)
-    rounded_rect(cr, ox, oy, 300 * k, 220 * k, 46 * k); cr.fill()
-    cr.set_source_rgba(rgb[0], rgb[1], rgb[2], rgb[3] if len(rgb) > 3 else 1.0)
-    rounded_rect(cr, ox + 140 * k, oy + 120 * k, 300 * k, 220 * k, 46 * k); cr.fill(); cr.restore()
+    """Osborne emblem: an SD card with one dot (the TaNa Lab icon without its frame).
+    back = optional colour for the dot (used by the Syrian identity themes); otherwise the dot is orange, or the card colour when col is not a hex string."""
+    cr.save(); cr.translate(x, y); cr.scale(size / 48.0, size / 48.0)
+    rgb = hex2rgb(col) if isinstance(col, str) else col
+    dot = hex2rgb(back) if back else hex2rgb('#F4A261') if isinstance(col, str) else col
+    rgba = lambda c: (c[0], c[1], c[2], c[3] if len(c) > 3 else 1.0)
+    cr.set_line_width(3.4); cr.set_line_cap(cairo.LINE_CAP_ROUND); cr.set_line_join(cairo.LINE_JOIN_ROUND); cr.set_source_rgba(*rgba(rgb))
+    cr.new_sub_path(); cr.move_to(12, 4); cr.line_to(29, 4); cr.line_to(39, 14); cr.line_to(39, 41)
+    cr.arc(36, 41, 3, 0, math.pi/2); cr.arc(12, 41, 3, math.pi/2, math.pi); cr.arc(12, 7, 3, math.pi, 3*math.pi/2); cr.close_path(); cr.stroke()
+    for lx in (16, 22, 28): cr.move_to(lx, 11); cr.line_to(lx, 17); cr.stroke()
+    cr.set_source_rgba(*rgba(dot)); cr.arc(24, 31, 6, 0, 2*math.pi); cr.fill(); cr.restore()
 
 class Emblem(Gtk.DrawingArea):
     def __init__(self, size, color='bar'):
