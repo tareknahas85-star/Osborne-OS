@@ -37,10 +37,7 @@ All files and `SHA256SUMS.txt` are on the [releases page](https://github.com/tar
 
 ## Videos · الفيديوهات
 
-🎬 Watch the whole thing on YouTube (made with AI help, Shami voice) · شوف كل شي عاليوتيوب (معمول بمساعدة الذكاء الاصطناعي، وصوت شامي):
-
-- ▶️ [Full walkthrough · الشرح الكامل](https://www.youtube.com/playlist?list=PLKVCo2bD6tZ0)
-- 📺 [Step by step · خطوة بخطوة](https://www.youtube.com/playlist?list=PLXL-Sy6MwrZQ)
+🎬 [TaNa Lab shorts on YouTube · فيديوهات TaNa Lab القصيرة عاليوتيوب](https://www.youtube.com/@tanalabtech/shorts)
 
 ---
 
